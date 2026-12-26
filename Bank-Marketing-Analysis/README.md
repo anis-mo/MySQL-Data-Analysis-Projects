@@ -83,6 +83,7 @@ The analysis answers questions such as:
 - WHERE 
 - ORDER BY
 - GROUP BY
+- HAVING
 - CASE
 - COUNT()
 - SUM()

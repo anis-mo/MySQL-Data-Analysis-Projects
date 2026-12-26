@@ -71,6 +71,7 @@ The analysis answered business questions such as :
 - SELECT
 - WHERE 
 - GROUP BY
+- HAVING
 - ORDER BY
 - Aggregate Functions 
 - CASE

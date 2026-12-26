@@ -67,7 +67,6 @@ The project answers questions such as :
 - How does Service history affect selling price ?
 - How does the number of previous owners affect selling price ?
 - How does mileage vary across manufacturing years ?
-- Which location has the most listed vehicles ?
 - What is the distribution of vehicles by fuel type ?
 - What is the distribution of vehicles by transmission ?
 - What is the distribution of vehicles by body type ?
@@ -81,6 +80,7 @@ The project answers questions such as :
 - SELECT
 - WHERE 
 - GROUP BY
+- HAVING
 - ORDER BY
 - LIMIT
 - COUNT()
